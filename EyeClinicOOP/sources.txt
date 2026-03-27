@@ -1,0 +1,12 @@
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\Main.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\Appointment.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\DiagnosisResult.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\Doctor.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\EyeDisease.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\Patient.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\model\Person.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\service\AIAnalyzer.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\service\ClinicService.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\service\MLAnalyzer.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\service\RuleBasedAnalyzer.java
+C:\Users\VICTUS\Documents\uni\sem8\практика\EyeClinicOOP\src\util\ConsoleUI.java
